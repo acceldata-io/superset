@@ -593,7 +593,7 @@ pyarrow==17.0.0
     #   apache-superset
     #   db-dtypes
     #   pandas-gbq
-pyasn1==0.6.1
+pyasn1==0.6.5
     # via
     #   -c requirements/base.txt
     #   pyasn1-modules
