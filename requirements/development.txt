@@ -438,7 +438,7 @@ mdurl==0.1.2
     # via
     #   -c requirements/base.txt
     #   markdown-it-py
-msgpack==1.2.2
+msgpack==1.2.3
     # via
     #   -c requirements/base.txt
     #   apache-superset
