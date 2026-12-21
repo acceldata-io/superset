@@ -69,11 +69,11 @@ dependencies = [
     "marshmallow>=3.0, <4",
     "msgpack>=1.0.0, <1.3",
     "nh3>=0.2.11, <0.3",
-    "numpy>1.23.5, <2.3",
+    "numpy>=2.0.0, <2.3",
     "packaging",
     # --------------------------
     # pandas and related (wanting pandas[performance] without numba as it's 100+MB and not needed)
-    "pandas[excel]>=2.1.4, <2.2",
+    "pandas[excel]>=2.2.2, <2.3",
     "bottleneck", # recommended performance dependency for pandas, see https://pandas.pydata.org/docs/getting_started/install.html#performance-dependencies-recommended
     # --------------------------
     "parsedatetime",
