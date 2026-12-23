@@ -454,7 +454,7 @@ nh3==0.2.21
     #   apache-superset
 nodeenv==1.8.0
     # via pre-commit
-numpy==2.2.6
+numpy==1.26.4
     # via
     #   -c requirements/base.txt
     #   apache-superset
@@ -508,7 +508,7 @@ packaging==25.0
     #   pytest
     #   shillelagh
     #   sqlalchemy-bigquery
-pandas==2.2.3
+pandas==2.1.4
     # via
     #   -c requirements/base.txt
     #   apache-superset
